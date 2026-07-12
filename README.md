@@ -1,8 +1,8 @@
 # Desktop Pet
 
-## Demo [WIP]
+## Demo
 
-
+![Desktop Pet demo](demo.gif)
 
 A tiny animated pixel cat that lives on your desktop. It bobs, blinks, paces
 back and forth across the screen, and reacts when you poke it.
